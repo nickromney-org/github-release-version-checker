@@ -24,29 +24,29 @@ The GitHub Release Version Checker helps you stay current with software releases
 <!-- version-check-start -->
 ## Daily Version Checks
 
-**Last updated:** 09 Dec 2026 23:43 UTC
+**Last updated:** 11 Dec 2026 02:03 UTC
 
 | Repository | Status | Latest Version | Command |
 |------------|--------|----------------|---------|
-| [GitHub Actions Runner](https://github.com/actions/runner/releases/tag/v2.338.2) | ![Status](https://img.shields.io/badge/current-green) | `v2.338.2` | `github-release-version-checker` |
+| [GitHub Actions Runner](https://github.com/actions/runner/releases/tag/v2.339.0) | ![Status](https://img.shields.io/badge/current-green) | `v2.339.0` | `github-release-version-checker` |
 | [Terraform](https://github.com/hashicorp/terraform/releases/tag/v1.17.3) | ![Status](https://img.shields.io/badge/current-green) | `v1.17.3` | `github-release-version-checker --repo hashicorp/terraform` |
-| [Node.js](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0) | ![Status](https://img.shields.io/badge/current-green) | `v27.0.0-alpha.0.2.0` | `github-release-version-checker --repo node` |
+| [Node.js](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0) | ![Status](https://img.shields.io/badge/current-green) | `v27.0.0-alpha.0.3.0` | `github-release-version-checker --repo node` |
 
 ### GitHub Actions Runner Release Timeline
 
 ```text
-2.338.2
+2.339.0
 
 
 📅 Release Expiry Timeline
 ─────────────────────────────────────────────────────
 Version    Release Date   Expiry Date    Status
-2.336.0    20 Jul 2026    25 Sep 2026    ❌ Expired 75 days ago
-2.337.0    26 Aug 2026    05 Nov 2026    ❌ Expired 34 days ago
-2.338.0    06 Oct 2026    25 Nov 2026    ❌ Expired 14 days ago
-2.338.2    26 Oct 2026    -              ✅ Latest (44 days ago)
+2.337.0    26 Aug 2026    05 Nov 2026    ❌ Expired 35 days ago
+2.338.0    06 Oct 2026    25 Nov 2026    ❌ Expired 15 days ago
+2.338.2    26 Oct 2026    09 Jan 2027    ✅ Valid (29 days left)
+2.339.0    10 Dec 2026    -              ✅ Latest (today)
 
-Checked at: 9 Dec 2026 23:43:28 UTC
+Checked at: 11 Dec 2026 02:03:09 UTC
 ```
 
 ## Quick Start
