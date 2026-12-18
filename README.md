@@ -24,13 +24,13 @@ The GitHub Release Version Checker helps you stay current with software releases
 <!-- version-check-start -->
 ## Daily Version Checks
 
-**Last updated:** 17 Dec 2026 15:26 UTC
+**Last updated:** 18 Dec 2026 15:26 UTC
 
 | Repository | Status | Latest Version | Command |
 |------------|--------|----------------|---------|
 | [GitHub Actions Runner](https://github.com/actions/runner/releases/tag/v2.339.1) | ![Status](https://img.shields.io/badge/current-green) | `v2.339.1` | `github-release-version-checker` |
 | [Terraform](https://github.com/hashicorp/terraform/releases/tag/v1.17.3) | ![Status](https://img.shields.io/badge/current-green) | `v1.17.3` | `github-release-version-checker --repo hashicorp/terraform` |
-| [Node.js](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0) | ![Status](https://img.shields.io/badge/current-green) | `v27.0.0-alpha.0.3.0` | `github-release-version-checker --repo node` |
+| [Node.js](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0) | ![Status](https://img.shields.io/badge/current-green) | `v27.0.0-alpha.0.4.0` | `github-release-version-checker --repo node` |
 
 ### GitHub Actions Runner Release Timeline
 
@@ -41,12 +41,12 @@ The GitHub Release Version Checker helps you stay current with software releases
 📅 Release Expiry Timeline
 ─────────────────────────────────────────────────────
 Version    Release Date   Expiry Date    Status
-2.338.0    06 Oct 2026    25 Nov 2026    ❌ Expired 22 days ago
-2.338.2    26 Oct 2026    09 Jan 2027    ✅ Valid (22 days left)
-2.339.0    10 Dec 2026    15 Jan 2027    ✅ Valid (28 days left)
-2.339.1    16 Dec 2026    -              ✅ Latest (1 day ago)
+2.338.0    06 Oct 2026    25 Nov 2026    ❌ Expired 23 days ago
+2.338.2    26 Oct 2026    09 Jan 2027    ✅ Valid (21 days left)
+2.339.0    10 Dec 2026    15 Jan 2027    ✅ Valid (27 days left)
+2.339.1    16 Dec 2026    -              ✅ Latest (2 days ago)
 
-Checked at: 17 Dec 2026 15:26:50 UTC
+Checked at: 18 Dec 2026 15:26:33 UTC
 ```
 
 ## Quick Start
