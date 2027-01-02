@@ -24,7 +24,7 @@ The GitHub Release Version Checker helps you stay current with software releases
 <!-- version-check-start -->
 ## Daily Version Checks
 
-**Last updated:** 01 Jan 2027 16:57 UTC
+**Last updated:** 02 Jan 2027 15:53 UTC
 
 | Repository | Status | Latest Version | Command |
 |------------|--------|----------------|---------|
@@ -41,12 +41,12 @@ The GitHub Release Version Checker helps you stay current with software releases
 📅 Release Expiry Timeline
 ─────────────────────────────────────────────────────
 Version    Release Date   Expiry Date    Status
-2.338.0    06 Oct 2026    25 Nov 2026    ❌ Expired 37 days ago
-2.338.2    26 Oct 2026    09 Jan 2027    ✅ Valid (7 days left)
-2.339.0    10 Dec 2026    15 Jan 2027    ✅ Valid (13 days left)
-2.339.1    16 Dec 2026    -              ✅ Latest (16 days ago)
+2.338.0    06 Oct 2026    25 Nov 2026    ❌ Expired 38 days ago
+2.338.2    26 Oct 2026    09 Jan 2027    ✅ Valid (6 days left)
+2.339.0    10 Dec 2026    15 Jan 2027    ✅ Valid (12 days left)
+2.339.1    16 Dec 2026    -              ✅ Latest (17 days ago)
 
-Checked at: 1 Jan 2027 16:57:08 UTC
+Checked at: 2 Jan 2027 15:53:34 UTC
 ```
 
 ## Quick Start
